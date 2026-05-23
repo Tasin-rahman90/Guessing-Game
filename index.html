@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Number Guessing Game</title>
+
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-indigo-950 via-slate-900 to-black min-h-screen flex items-center justify-center text-white overflow-hidden">
+
+
+    <div class="absolute w-72 h-72 bg-purple-500/30 rounded-full blur-3xl top-10 left-10 animate-pulse"></div>
+    <div class="absolute w-72 h-72 bg-cyan-500/20 rounded-full blur-3xl bottom-10 right-10 animate-pulse"></div>
+
+   
+    <div class="w-[90%] md:w-[500px] bg-white/10 backdrop-blur-lg border border-white/20 rounded-3xl p-8 shadow-2xl">
+
+
+        <div class="welcomeUi text-center">
+
+            <h1 class="text-4xl font-bold mb-4 bg-gradient-to-r from-cyan-400 to-purple-400 text-transparent bg-clip-text animate-pulse">
+                Number Guessing Game
+            </h1>
+
+            <p class="text-gray-300 mb-8">
+                Welcome to the game 🎮
+            </p>
+
+            <button class="enterBtn px-8 py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-purple-500 hover:scale-105 hover:shadow-lg hover:shadow-cyan-500/30 duration-300 font-semibold">
+                Enter Game
+            </button>
+
+        </div>
+
+   
+        <div class="fstUi hidden text-center">
+
+            <h2 class="fstuihedding text-3xl font-bold mb-6">
+                Please Enter Your Name
+            </h2>
+
+            <input 
+                class="fstinput w-full p-4 rounded-xl bg-white/10 border border-white/20 outline-none focus:border-cyan-400 duration-300 mb-5"
+                type="text"
+                placeholder="Enter your name"
+            >
+
+            <button class="fstbtn w-full py-3 rounded-xl bg-cyan-500 hover:bg-cyan-400 hover:scale-[1.02] duration-300 font-semibold">
+                Continue
+            </button>
+
+        </div>
+
+
+        <div class="scndUi hidden text-center">
+
+            <h2 class="scnduihedding text-3xl font-bold mb-6">
+                Welcome Player One
+            </h2>
+
+            <input 
+                class="scndinput w-full p-4 rounded-xl bg-white/10 border border-white/20 outline-none focus:border-purple-400 duration-300 mb-5"
+                type="number"
+                placeholder="Enter a number"
+            >
+
+            <button class="scndbtn w-full py-3 rounded-xl bg-purple-500 hover:bg-purple-400 hover:scale-[1.02] duration-300 font-semibold">
+                Submit Number
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
